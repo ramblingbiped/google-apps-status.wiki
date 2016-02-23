@@ -1,10 +1,12 @@
-Welcome to the google-app-status wiki!
+#Welcome to the google-app-status wiki!
 
-Required:
+## Required Packages
+***
+
 * Selenium (pip install selenium)
 * PhantomJS (http://phantomjs.org/download.html)
 
-Workflow
+##Workflow
 ***
 
 Done:
