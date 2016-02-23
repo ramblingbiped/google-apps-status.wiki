@@ -13,9 +13,9 @@ Done:
 * Scraping status of Apps Services from http://www.google.com/appsstatus
 * Use a dictionary to store service reference
 * Iterate through dictionary to check service statuses 
-
+* Replaced print statement with notification command(s) via smtplib
+* Created app credentials to allow the script to authenticate to Google's SMTP servers without multifactor authentication.
 
 To-do:
-* Decide on method of notification for service interruptions
-* Replace print statement with notification command(s)
+
 * Test... Test... test......
