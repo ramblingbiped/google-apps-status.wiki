@@ -1,5 +1,7 @@
 #Welcome to the google-app-status wiki!
 
+This script was created to actively monitor Google Apps statuses and provide a proactive notification in case of failure/downtime.  Package dependencies are listed below.  It was built and tested on Windows 10 using IntelliJ PyCharm and Python 3.5.
+
 ## Dependencies
 ***
 
