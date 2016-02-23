@@ -1,6 +1,6 @@
 #Welcome to the google-app-status wiki!
 
-## Required Packages
+## Dependencies
 ***
 
 * Selenium (pip install selenium)
